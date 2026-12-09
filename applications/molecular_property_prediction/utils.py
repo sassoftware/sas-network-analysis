@@ -32,7 +32,11 @@ logger = logging.getLogger(__name__)
 # ===========================================================================
 
 class ADMETDataset:
-    """One TDC ADMET dataset: wraps the ``admet_group`` so TDC is touched in one place.
+    """Manage a Therapeutics Data Commons (TDC) ADMET benchmark dataset.
+ 
+    Provides a unified interface for loading an ADMET benchmark dataset,
+    obtaining training and validation splits, and evaluating predictions
+    on the fixed test set.
 
     ``group`` is the TDC ``admet_group``; ``name`` is TDC's normalized dataset name;
     ``all_df`` is train_val + test (the featurize order) with TDC's native
